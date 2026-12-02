@@ -43,7 +43,8 @@ export class GitHub {
     try { detail = (await r.json()).message || ""; } catch { /* sem corpo */ }
     if (r.status === 401) throw new GitError("O acesso do painel ao site venceu ou foi desligado. Abra “configurar.html” para renovar.", 401);
     if (r.status === 403 && /rate limit/i.test(detail)) throw new GitError("O GitHub pediu uma pausa (limite de requisições). Espere alguns minutos.", 403);
-    if (r.status === 403 || r.status === 404) throw new GitError("O painel não tem permissão para alterar o site. Abra “configurar.html” para refazer o acesso.", r.status);
+    if (r.status === 404) throw new GitError("O token não enxerga este repositório. Crie o token de novo no GitHub: em “Repository access” escolha “Only select repositories” e marque aquelafilmaker, e confira se o nome do repositório está certo (usuario/repositorio).", 404);
+    if (r.status === 403) throw new GitError("O token enxerga o repositório mas não pode alterar. Crie o token de novo com a permissão “Contents: Read and write” (em Repository permissions).", 403);
     if (r.status === 409 || r.status === 422) throw new GitError("O site mudou enquanto você editava (alguém publicou antes). Recarregue o painel e refaça a alteração.", r.status);
     throw new GitError(`Erro do GitHub (${r.status}). ${detail}`, r.status);
   }
