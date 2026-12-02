@@ -67,7 +67,7 @@ input[type=checkbox] { accent-color: var(--color-ink); }
 .check input { width: 18px; height: 18px; }
 
 /* estrutura */
-.shell { display: grid; grid-template-columns: minmax(340px, 540px) 1fr; height: 100dvh; }
+.shell { display: grid; grid-template-columns: minmax(320px, 520px) minmax(0, 1fr); height: 100dvh; }
 .editor { display: flex; flex-direction: column; min-height: 0; border-right: 1px solid var(--line); }
 .topbar { display: flex; gap: 8px; align-items: center; padding: 10px 14px; border-bottom: 1px solid var(--line); flex-wrap: wrap; }
 .topbar h1 { font-size: 26px; font-weight: 700; margin: 0 auto 0 0; line-height: 1.1; }
@@ -141,11 +141,59 @@ dialog .actions { display: flex; gap: 8px; justify-content: flex-end; margin-top
 #toast.is-on { opacity: 1; transform: translate(-50%, 0); }
 #toast.is-bad { background: var(--danger); }
 
-@media (max-width: 900px) {
-  .shell { grid-template-columns: 1fr; }
+/* --- Celular e tablet: uma coluna só; "Ver página" alterna entre editar e prévia --- */
+.shell > * { min-width: 0; }
+@media (max-width: 760px) {
+  .shell { grid-template-columns: minmax(0, 1fr); }
+  .editor { border-right: 0; }
   .preview { display: none; }
   body.show-preview .editor { display: none; }
   body.show-preview .preview { display: flex; height: 100dvh; }
-  .mobile-switch { display: inline-flex; }
+  .mobile-switch { display: inline-block; }
+  .preview__bar { flex-wrap: wrap; padding: 8px 10px; }
+  .preview__stage { padding: 0 8px 8px; }
+  .preview.is-phone .preview__frame { max-width: 100%; }
+
+  /* toques confortáveis e sem o zoom automático do iPhone nos campos */
+  .btn { min-height: 40px; padding: 8px 14px; }
+  .btn--small { min-height: 36px; padding: 6px 11px; }
+  .icon { width: 40px; height: 40px; font-size: 18px; }
+  input[type=text], input[type=url], input[type=password], input[type=date], select, textarea { font-size: 16px; padding: 10px 11px; }
+  .check input { width: 22px; height: 22px; }
+  .tab { padding: 12px 6px 8px; }
+
+  .topbar { padding: 8px 10px; gap: 6px; }
+  .topbar h1 { flex: 1 0 100%; font-size: 22px; }
+  .topbar .btn { flex: 1 1 auto; text-align: center; padding-inline: 8px; }
+  .topbar .btn--primary { flex-basis: 100%; }
+  .tabs { padding: 0 10px; overflow-x: auto; }
+  .scroll { padding: 12px 10px 90px; -webkit-overflow-scrolling: touch; }
+  .login { padding: 6vh 14px 28px; }
   .login h1 { font-size: 44px; }
+  .panel { padding: 16px; }
+
+  /* cada bloco: uma linha só (título + setas, ocultar, duplicar, excluir); arrastar vira "subir/descer" */
+  .card__head { padding: 2px 2px 2px 8px; gap: 0; }
+  .card__head .icon { width: 36px; height: 40px; font-size: 17px; }
+  .card__grip { display: none; }
+  .card__title { gap: 8px; }
+  .card__kind { min-width: 0; }
+  .card__body { padding: 0 12px 14px; }
+  .card__thumbs { display: none; }
+  .row > .field { flex-basis: 100%; }
+  .picker { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+
+  .gal-photos { gap: 4px; }
+  .gal-photo__bar { flex-wrap: wrap; padding: 2px; }
+  .gal-photo__bar button { width: 34px; height: 34px; font-size: 15px; }
+  .focus { width: min(220px, 100%); }
+  dialog { padding: 18px; max-height: calc(100dvh - 24px); overflow: auto; }
+  dialog .actions { flex-wrap: wrap; }
+  dialog .actions .btn { flex: 1 1 auto; }
+  dialog h2 { font-size: 28px; }
+}
+@media (max-width: 480px) {
+  body { font-size: 15px; }
+  .login h1 { font-size: 40px; }
+  .picker { grid-template-columns: 1fr; }
 }

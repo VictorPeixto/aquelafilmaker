@@ -728,3 +728,31 @@ html:has(.splash) { overflow: hidden; }
 .contact--no-image .contact__content {
   padding-inline: var(--gutter);
 }
+
+/* --- Telas de computador e tablet ---------------------------------------
+   O celular (até 767px) segue as regras acima. Daqui para cima o conteúdo
+   ganha uma largura confortável, as fotos em pé não ocupam a coluna inteira
+   e a capa cresce junto com a tela. */
+@media (min-width: 768px) and (max-width: 1099px) {
+  :root { --gutter: 12%; }                  /* tablet: coluna mais larga que os 20% do desktop */
+}
+
+/* foto em pé sozinha numa linha: não precisa ocupar a coluna inteira */
+@media (min-width: 768px) {
+  .mosaic--p { width: 64%; margin-inline: auto; }
+}
+
+@media (min-width: 1100px) {
+  :root { --gutter: max(20%, calc((100% - 1040px) / 2)); }   /* coluna nunca passa de 1040px */
+
+  /* texto com linhas de leitura confortáveis (≈ 820px) */
+  .text { padding-inline: max(var(--gutter), calc((100% - 820px) / 2)); }
+
+  .hero__title { font-size: clamp(88px, 7.4vw, 150px); }
+  .hero__subtitle { font-size: clamp(21px, 1.5vw, 30px); }
+  .hero__text { width: 80%; }
+}
+
+@media (min-width: 1100px) and (min-height: 1300px), (min-width: 2200px) {
+  .text { font-size: 21px; }
+}

@@ -476,7 +476,7 @@ function galleryFields(b) {
     const choices = LAYOUT_NAMES.filter((n) => n.length === lay.length);
     const top = h("div", { class: "gal-row__top" }, `Linha ${ri + 1}`,
       !b.auto && choices.length > 1 ? (() => {
-        const s = h("select", {}, choices.map((n) => h("option", { value: n, selected: n === lay }, n.toUpperCase().replace(/L/g, "▭").replace(/P/g, "▯"))));
+        const s = h("select", {}, choices.map((n) => h("option", { value: n, selected: n === lay }, [...n].map((c) => (c === "l" ? "horizontal" : "vertical")).join(" + "))));
         s.addEventListener("change", () => { const r = rowsFor(b).slice(); r[ri] = s.value; b.rows = r; touch(true); renderEditor(); });
         return s;
       })() : null);
