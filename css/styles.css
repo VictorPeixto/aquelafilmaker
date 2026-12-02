@@ -18,6 +18,12 @@
   --color-body: #111a0b;
   --color-surface: #fff;
   --color-hero-fallback: #484848;
+  --color-hero-text: #fff;
+  --color-button: #000;           /* botões */
+  --color-button-text: #fff;
+  --color-link: #529fc6;          /* links dentro dos textos */
+  --hero-shade: 1;                /* intensidade do escurecimento atrás do título (0 = nenhum) */
+  --hero-focus: 60% 6%;           /* ponto da foto do hero que fica sempre visível */
 
   --font-display: "bebas-neue", "Bebas Neue", Impact, sans-serif;                 /* título do hero */
   --font-heading: "bebas-neue-by-fontfabric", "bebas-neue", Impact, sans-serif;   /* h2 e h3 */
@@ -173,7 +179,7 @@ html:has(.splash) { overflow: hidden; }
   min-height: 100svh;
   padding: 64px 5%;
   background: var(--color-hero-fallback);
-  color: #fff;
+  color: var(--color-hero-text);
   text-align: center;
   isolation: isolate;
   overflow: hidden;
@@ -186,7 +192,7 @@ html:has(.splash) { overflow: hidden; }
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: 60% 6%;   /* enquadra o jogador da enterrada */
+  object-position: var(--hero-focus);   /* enquadra o jogador da enterrada */
   transform: scale(var(--hero-zoom, 1));   /* 1 → 1.1 conforme a rolagem (main.js) */
   will-change: transform;
 }
@@ -271,9 +277,9 @@ html:has(.splash) { overflow: hidden; }
   background: linear-gradient(
     to bottom,
     rgba(0, 0, 0, 0) 0%,
-    rgba(0, 0, 0, 0.25) 25%,
-    rgba(0, 0, 0, 0.5) 50%,
-    rgba(0, 0, 0, 0.25) 75%,
+    rgba(0, 0, 0, calc(0.25 * var(--hero-shade))) 25%,
+    rgba(0, 0, 0, calc(0.5 * var(--hero-shade))) 50%,
+    rgba(0, 0, 0, calc(0.25 * var(--hero-shade))) 75%,
     rgba(0, 0, 0, 0) 100%
   );
 }
@@ -384,8 +390,8 @@ html:has(.splash) { overflow: hidden; }
   display: inline-block;
   padding: 7px 17px;
   border-radius: 0.2em;
-  background: #000;
-  color: #fff;
+  background: var(--color-button);
+  color: var(--color-button-text);
   font-size: 17px;
   line-height: 1.8;
   text-decoration: none;
@@ -395,6 +401,7 @@ html:has(.splash) { overflow: hidden; }
 .button:hover,
 .button:focus-visible {
   background: #262626;
+  background: color-mix(in srgb, var(--color-button), #fff 15%);
 }
 
 @media (max-width: 767px) {
@@ -492,8 +499,9 @@ html:has(.splash) { overflow: hidden; }
   object-fit: cover;
 }
 
+.text a:not(.button),
 .contact__content a:not(.button) {
-  color: #529fc6;
+  color: var(--color-link);
 }
 
 @media (max-width: 767px) {
@@ -663,4 +671,60 @@ html:has(.splash) { overflow: hidden; }
   .lightbox[open],
   .lightbox[open] .lightbox__image { animation: none; }
   .to-top { transition: none; }
+}
+
+/* --- Blocos criados pelo painel (/admin/): data, vídeo, espaço ------------ */
+.hero__date {
+  display: block;
+  margin-top: 0.2em;
+  font-size: 0.8em;
+  opacity: 0.85;
+}
+
+.text .date {
+  font-size: 15px;
+  letter-spacing: 0.04em;
+  opacity: 0.65;
+}
+
+.media {
+  padding: 20px var(--gutter);
+}
+
+.media__frame {
+  position: relative;
+  width: 100%;
+  max-width: var(--max, none);
+  margin-inline: auto;
+  aspect-ratio: var(--ratio, 16 / 9);
+  background: #000;
+}
+
+.media__frame iframe,
+.media__frame video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+.media__caption {
+  margin-top: 10px;
+  font-size: 15px;
+  text-align: center;
+  opacity: 0.7;
+}
+
+@media (max-width: 767px) {
+  .media { padding-block: 10px; }
+}
+
+.contact--no-image {
+  grid-template-columns: 1fr;
+  min-height: 0;
+}
+
+.contact--no-image .contact__content {
+  padding-inline: var(--gutter);
 }

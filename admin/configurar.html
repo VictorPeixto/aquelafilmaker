@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Configurar acesso · Painel</title>
+  <link rel="icon" type="image/png" href="../assets/img/favicon.png">
+  <link rel="stylesheet" href="../css/styles.css">
+  <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+  <main class="login">
+    <h1>Configurar o acesso do painel</h1>
+    <p>Só é preciso fazer isto uma vez (e de novo quando o token vencer). Aqui você escolhe o usuário e a senha que vão abrir o painel.</p>
+    <form class="panel" id="f">
+      <label class="field"><span>Usuário que você quer usar</span><input type="text" id="user" autocomplete="off" autocapitalize="none" spellcheck="false" required></label>
+      <label class="field"><span>Senha (mínimo 10 caracteres)</span><input type="password" id="pass" autocomplete="new-password" minlength="10" required></label>
+      <label class="field"><span>Repita a senha</span><input type="password" id="pass2" autocomplete="new-password" required></label>
+      <label class="field"><span>Token do GitHub</span><input type="password" id="token" autocomplete="off" placeholder="github_pat_…" required>
+        <small>Fica guardado criptografado; só o usuário e a senha acima conseguem abrir.</small></label>
+      <label class="field"><span>Repositório</span><input type="text" id="repo" autocomplete="off" spellcheck="false" required></label>
+      <div style="margin-top:16px"><button class="btn btn--primary" style="width:100%;padding:11px" type="submit" id="go">Salvar acesso</button></div>
+      <div class="err" id="err" role="alert"></div>
+      <div class="ok" id="ok" role="status"></div>
+    </form>
+    <div class="panel" style="margin-top:14px"><details>
+      <summary>Como criar o token (1 minuto)</summary>
+      <ol>
+        <li>Entre no GitHub e abra <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">github.com/settings/personal-access-tokens/new</a>.</li>
+        <li>“Token name”: Painel. “Expiration”: o prazo máximo.</li>
+        <li>“Repository access” → “Only select repositories” → escolha só o repositório do site.</li>
+        <li>“Permissions” → “Repository permissions” → “Contents” → <b>Read and write</b>.</li>
+        <li>“Generate token”, copie o código (começa com github_pat_) e cole acima.</li>
+      </ol></details></div>
+  </main>
+  <script type="module" src="configurar.js"></script>
+</body>
+</html>

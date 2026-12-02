@@ -1,0 +1,877 @@
+{
+ "version": 1,
+ "site": {
+  "title": "AQUELA FILMMAKER | Vídeos esportivos",
+  "description": "Aquela Filmmaker: vídeos esportivos, fotografia, captação e edição rápida, conteúdo pronto para o Instagram. SC | PR.",
+  "shareDescription": "Vídeos esportivos, fotografia e conteúdo pronto para o Instagram.",
+  "url": "https://victorpeixto.github.io/aquelafilmaker/",
+  "lang": "pt-BR"
+ },
+ "hero": {
+  "title": "AQUELA FILMMAKER",
+  "subtitle": "VÍDEOS ESPORTIVOS",
+  "date": {
+   "mode": "off"
+  },
+  "image": {
+   "base": "hero",
+   "ws": [
+    640,
+    1024,
+    1600,
+    2000
+   ],
+   "w": 2000,
+   "h": 2667,
+   "ext": "webp"
+  },
+  "focus": "60% 6%",
+  "shade": 1,
+  "showHint": true,
+  "hintTarget": "quem-e"
+ },
+ "theme": {},
+ "blocks": [
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "QUEM É A AQUELA FILMMAKER ?",
+   "centered": false,
+   "id": "quem-e"
+  },
+  {
+   "type": "text",
+   "text": "Vídeos esportivos, fotografia e captação com edição rápida. Conteúdo pronto pro Instagram, direto da quadra, do campo e da areia.\n\nAtuação em SC e PR."
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "FUTEBOL",
+   "centered": false,
+   "id": "futebol"
+  },
+  {
+   "type": "gallery",
+   "auto": false,
+   "photos": [
+    {
+     "id": "futebol-01",
+     "alt": "Jogador veterano de camisa amarela dá entrevista em campo",
+     "w": 1080,
+     "h": 1440
+    },
+    {
+     "id": "futebol-02",
+     "alt": "Jogador de camisa azul com o número 20 em quadra de futebol, com a torcida ao fundo",
+     "w": 1080,
+     "h": 1440
+    },
+    {
+     "id": "futebol-03",
+     "alt": "Jogador de camisa amarela e verde em pé no gramado, com a torcida ao fundo",
+     "w": 1080,
+     "h": 1440
+    },
+    {
+     "id": "futebol-04",
+     "alt": "Jogador de camisa azul número 20 conduz a bola no campo, com torcida ao fundo",
+     "w": 1200,
+     "h": 1600
+    },
+    {
+     "id": "futebol-05",
+     "alt": "Jogador de azul chuta a bola em jogo de futebol society, com a torcida ao fundo",
+     "w": 1200,
+     "h": 1600
+    },
+    {
+     "id": "futebol-06",
+     "alt": "Jogador de azul parte para cima da bola em campo sintético",
+     "w": 1200,
+     "h": 1600
+    },
+    {
+     "id": "futebol-07",
+     "alt": "Jogador de azul chuta a bola em campo, com a arquibancada ao fundo",
+     "w": 1200,
+     "h": 1600
+    },
+    {
+     "id": "futebol-08",
+     "alt": "Jogador número 20 disputa a bola com adversário de amarelo",
+     "w": 1200,
+     "h": 1600
+    },
+    {
+     "id": "futebol-09",
+     "alt": "Jogador de azul avança sobre o goleiro em campo com redes",
+     "w": 1200,
+     "h": 1600
+    },
+    {
+     "id": "futebol-10",
+     "alt": "Jogador de azul controla a bola em campo, com a torcida atrás",
+     "w": 1200,
+     "h": 1600
+    },
+    {
+     "id": "futebol-11",
+     "alt": "Dois jogadores disputam a bola perto do gol à noite",
+     "w": 1200,
+     "h": 1600
+    },
+    {
+     "id": "futebol-12",
+     "alt": "Jogador de azul em movimento, com a torcida ao fundo",
+     "w": 1200,
+     "h": 1600
+    },
+    {
+     "id": "futebol-13",
+     "alt": "Jogador de azul posa para fotos de torcedores atrás do alambrado",
+     "w": 1200,
+     "h": 1600
+    },
+    {
+     "id": "futebol-14",
+     "alt": "Jogador número 20 de camisa azul diante da torcida atrás da grade",
+     "w": 1200,
+     "h": 1600
+    },
+    {
+     "id": "futebol-15",
+     "alt": "Jogador número 20 de azul domina a bola com a torcida ao fundo",
+     "w": 1200,
+     "h": 1600
+    },
+    {
+     "id": "futebol-16",
+     "alt": "Jogador número 20 de costas em campo, com o público ao fundo",
+     "w": 1200,
+     "h": 1600
+    }
+   ],
+   "rows": [
+    "p",
+    "pp",
+    "p",
+    "ppp",
+    "pp",
+    "ppp",
+    "pp",
+    "pp"
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "FUTEVÔLEI",
+   "centered": false,
+   "id": "futevolei"
+  },
+  {
+   "type": "gallery",
+   "auto": false,
+   "photos": [
+    {
+     "id": "futevolei-01",
+     "alt": "Atleta de futevôlei em voadora no ar, com a bola acima da cabeça",
+     "w": 1200,
+     "h": 1500
+    },
+    {
+     "id": "futevolei-02",
+     "alt": "Atleta salta de olho na bola em quadra coberta",
+     "w": 1200,
+     "h": 1500
+    },
+    {
+     "id": "futevolei-03",
+     "alt": "Atleta de futevôlei domina a bola na areia, levantando poeira",
+     "w": 1200,
+     "h": 1500
+    },
+    {
+     "id": "futevolei-04",
+     "alt": "Atleta de futevôlei toca a bola na areia, com a rede ao fundo",
+     "w": 1200,
+     "h": 1500
+    },
+    {
+     "id": "futevolei-05",
+     "alt": "Atleta de futevôlei cabeceia a bola, em close",
+     "w": 1200,
+     "h": 1500
+    }
+   ],
+   "rows": [
+    "p",
+    "pp",
+    "pp"
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "BASQUETE",
+   "centered": false,
+   "id": "basquete"
+  },
+  {
+   "type": "gallery",
+   "auto": false,
+   "photos": [
+    {
+     "id": "basquete-01",
+     "alt": "Jogador de basquete enterra a bola na cesta, com adversários por baixo",
+     "w": 1200,
+     "h": 1600
+    },
+    {
+     "id": "basquete-02",
+     "alt": "Jogador de camiseta preta segura a bola de basquete na quadra",
+     "w": 1200,
+     "h": 1501
+    },
+    {
+     "id": "basquete-03",
+     "alt": "Jogador de camisa vermelha e preta olha para a câmera em quadra de basquete",
+     "w": 1200,
+     "h": 1501
+    },
+    {
+     "id": "basquete-04",
+     "alt": "Jogador de basquete sorri em quadra durante o jogo",
+     "w": 1200,
+     "h": 1501
+    },
+    {
+     "id": "basquete-05",
+     "alt": "Jogador de camisa azul número 55 em quadra de basquete",
+     "w": 1200,
+     "h": 1501
+    },
+    {
+     "id": "basquete-06",
+     "alt": "Jogador de camisa preta segura a bola de basquete em quadra",
+     "w": 1200,
+     "h": 1501
+    },
+    {
+     "id": "basquete-07",
+     "alt": "Jogador de camisa azul segura a bola de basquete 3x3",
+     "w": 1200,
+     "h": 1501
+    }
+   ],
+   "rows": [
+    "p",
+    "pp",
+    "ppp",
+    "p"
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "BEACH TENNIS",
+   "centered": false,
+   "id": "beach-tennis"
+  },
+  {
+   "type": "gallery",
+   "auto": false,
+   "photos": [
+    {
+     "id": "beach-tennis-01",
+     "alt": "Atleta de beach tennis com raquete e óculos, em close",
+     "w": 1200,
+     "h": 1600
+    },
+    {
+     "id": "beach-tennis-02",
+     "alt": "Atleta salta para sacar na areia, com o mar ao fundo",
+     "w": 1200,
+     "h": 1600
+    },
+    {
+     "id": "beach-tennis-03",
+     "alt": "Atleta de beach tennis lança a bola para o saque na praia",
+     "w": 1200,
+     "h": 1600
+    }
+   ],
+   "rows": [
+    "p",
+    "pp"
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "ATLETISMO",
+   "centered": false,
+   "id": "atletismo"
+  },
+  {
+   "type": "gallery",
+   "auto": false,
+   "photos": [
+    {
+     "id": "atletismo-01",
+     "alt": "Atleta sorri de braços erguidos no estádio",
+     "w": 873,
+     "h": 1164
+    },
+    {
+     "id": "atletismo-02",
+     "alt": "Atleta de camisa amarela sorri olhando para baixo",
+     "w": 873,
+     "h": 1164
+    },
+    {
+     "id": "atletismo-03",
+     "alt": "Jovem de camisa preta faz sinal de paz no estádio",
+     "w": 873,
+     "h": 1164
+    },
+    {
+     "id": "atletismo-04",
+     "alt": "Mulher de óculos e casaco preto faz sinal de paz na grama",
+     "w": 873,
+     "h": 1164
+    },
+    {
+     "id": "atletismo-05",
+     "alt": "Mulher de camiseta rosa sorri durante o treino",
+     "w": 873,
+     "h": 1164
+    },
+    {
+     "id": "atletismo-06",
+     "alt": "Corredor de camiseta azul sorri ao correr",
+     "w": 873,
+     "h": 1164
+    },
+    {
+     "id": "atletismo-07",
+     "alt": "Retrato de jovem sorridente de capuz verde",
+     "w": 873,
+     "h": 1164
+    },
+    {
+     "id": "atletismo-08",
+     "alt": "Atleta de camisa amarela se prepara para lançar",
+     "w": 873,
+     "h": 1164
+    },
+    {
+     "id": "atletismo-09",
+     "alt": "Atleta de regata amarela sorri atrás da tela",
+     "w": 873,
+     "h": 1164
+    },
+    {
+     "id": "atletismo-10",
+     "alt": "Jovem de camisa amarela sentado sorri",
+     "w": 873,
+     "h": 1164
+    },
+    {
+     "id": "atletismo-11",
+     "alt": "Jovem de moletom bege sentado no estádio",
+     "w": 873,
+     "h": 1164
+    },
+    {
+     "id": "atletismo-12",
+     "alt": "Atleta de camisa amarela caminha com sorriso em campo",
+     "w": 873,
+     "h": 1164
+    },
+    {
+     "id": "atletismo-13",
+     "alt": "Atleta de regata preta segura o peso do arremesso",
+     "w": 873,
+     "h": 1164
+    },
+    {
+     "id": "atletismo-14",
+     "alt": "Atleta com a camisa de Santa Catarina corre sorrindo",
+     "w": 873,
+     "h": 1164
+    },
+    {
+     "id": "atletismo-15",
+     "alt": "Jovem de boné e moletom cinza sorri",
+     "w": 873,
+     "h": 1164
+    },
+    {
+     "id": "atletismo-16",
+     "alt": "Treinador de camiseta preta comemora de punho fechado",
+     "w": 873,
+     "h": 1164
+    }
+   ],
+   "rows": [
+    "p",
+    "pp",
+    "ppp",
+    "pp",
+    "ppp",
+    "ppp",
+    "pp"
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "CORRIDA",
+   "centered": false,
+   "id": "corrida"
+  },
+  {
+   "type": "gallery",
+   "auto": false,
+   "photos": [
+    {
+     "id": "corrida-01",
+     "alt": "Corredor de camiseta branca passa em velocidade na pista",
+     "w": 1200,
+     "h": 1600
+    },
+    {
+     "id": "corrida-02",
+     "alt": "Corredor de branco na pista azul",
+     "w": 1200,
+     "h": 1600
+    },
+    {
+     "id": "corrida-03",
+     "alt": "Corredor de camiseta azul em passada sobre a grama",
+     "w": 1200,
+     "h": 1600
+    },
+    {
+     "id": "corrida-04",
+     "alt": "Corredor sem camisa treina na pista",
+     "w": 1200,
+     "h": 1598
+    },
+    {
+     "id": "corrida-05",
+     "alt": "Corredor de camiseta vermelha e verde na pista",
+     "w": 1200,
+     "h": 1598
+    },
+    {
+     "id": "corrida-06",
+     "alt": "Corredor em passada longa ao lado da pista",
+     "w": 1200,
+     "h": 1600
+    },
+    {
+     "id": "corrida-07",
+     "alt": "Corredor de camisa preta e tênis azul na pista",
+     "w": 1200,
+     "h": 1600
+    },
+    {
+     "id": "corrida-08",
+     "alt": "Duas corredoras comemoram de braços erguidos na ciclovia",
+     "w": 1023,
+     "h": 1364
+    },
+    {
+     "id": "corrida-09",
+     "alt": "Duas corredoras de mãos dadas na orla ao pôr do sol",
+     "w": 1023,
+     "h": 1364
+    },
+    {
+     "id": "corrida-10",
+     "alt": "Duas amigas posam abraçadas depois da corrida",
+     "w": 1023,
+     "h": 1364
+    }
+   ],
+   "rows": [
+    "p",
+    "ppp",
+    "pp",
+    "p",
+    "p",
+    "pp"
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "SKATE",
+   "centered": false,
+   "id": "skate"
+  },
+  {
+   "type": "gallery",
+   "auto": false,
+   "photos": [
+    {
+     "id": "skate-01",
+     "alt": "Skatista salta sobre o obstáculo ao lado de uma árvore",
+     "w": 895,
+     "h": 1193
+    },
+    {
+     "id": "skate-02",
+     "alt": "Skatista de capuz em manobra na pista",
+     "w": 1080,
+     "h": 1440
+    },
+    {
+     "id": "skate-03",
+     "alt": "Skatista no ar com o skate, em manobra",
+     "w": 1080,
+     "h": 1440
+    },
+    {
+     "id": "skate-04",
+     "alt": "Skatista de camisa preta com joelheiras sobe a borda da pista",
+     "w": 1080,
+     "h": 1440
+    },
+    {
+     "id": "skate-05",
+     "alt": "Skatista de camisa preta em manobra na pista de bowl",
+     "w": 1080,
+     "h": 1440
+    },
+    {
+     "id": "skate-06",
+     "alt": "Skatista desce a rampa de braço aberto",
+     "w": 1080,
+     "h": 1440
+    },
+    {
+     "id": "skate-07",
+     "alt": "Skatista de capacete e joelheiras na pista",
+     "w": 1080,
+     "h": 1440
+    },
+    {
+     "id": "skate-08",
+     "alt": "Skatista na borda da pista de skate",
+     "w": 1080,
+     "h": 1440
+    },
+    {
+     "id": "skate-09",
+     "alt": "Skatista de capacete em movimento na pista",
+     "w": 1080,
+     "h": 1440
+    },
+    {
+     "id": "skate-10",
+     "alt": "Skatista de camiseta preta empurra o skate",
+     "w": 1080,
+     "h": 1440
+    },
+    {
+     "id": "skate-11",
+     "alt": "Criança de capacete andando de skate na pista",
+     "w": 1080,
+     "h": 1440
+    },
+    {
+     "id": "skate-12",
+     "alt": "Criança de capacete anda de skate",
+     "w": 1080,
+     "h": 1440
+    },
+    {
+     "id": "skate-13",
+     "alt": "Criança de capacete sobe a rampa no skate",
+     "w": 1080,
+     "h": 1440
+    }
+   ],
+   "rows": [
+    "p",
+    "pp",
+    "ppp",
+    "pp",
+    "ppp",
+    "pp"
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "CROSSFIT",
+   "centered": false,
+   "id": "crossfit"
+  },
+  {
+   "type": "gallery",
+   "auto": false,
+   "photos": [
+    {
+     "id": "crossfit-01",
+     "alt": "Atleta levanta a barra acima da cabeça no box de CrossFit",
+     "w": 1200,
+     "h": 1600
+    },
+    {
+     "id": "crossfit-02",
+     "alt": "Atleta sustenta a barra com os braços estendidos no box",
+     "w": 1200,
+     "h": 1599
+    },
+    {
+     "id": "crossfit-03",
+     "alt": "Atleta de cabeça para baixo em parada de mão no box",
+     "w": 1200,
+     "h": 1600
+    },
+    {
+     "id": "crossfit-04",
+     "alt": "Atleta de camiseta preta no box de CrossFit",
+     "w": 1200,
+     "h": 1600
+    },
+    {
+     "id": "crossfit-05",
+     "alt": "Atleta pendurado na barra em movimento de ginástica",
+     "w": 1200,
+     "h": 1601
+    }
+   ],
+   "rows": [
+    "p",
+    "pp",
+    "pp"
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "FLAG FOOTBALL",
+   "centered": false,
+   "id": "flag-football"
+  },
+  {
+   "type": "gallery",
+   "auto": false,
+   "photos": [
+    {
+     "id": "flag-football-01",
+     "alt": "Jogador de flag football salta para pegar a bola",
+     "w": 1200,
+     "h": 1502
+    },
+    {
+     "id": "flag-01",
+     "alt": "Jogador de uniforme verde desvia de um adversário durante o jogo de flag football",
+     "w": 1200,
+     "h": 1401
+    },
+    {
+     "id": "flag-02",
+     "alt": "Jogador número 30 corre pelo campo de flag football",
+     "w": 1200,
+     "h": 1401
+    },
+    {
+     "id": "flag-03",
+     "alt": "Disputa de bola entre jogadores de flag football",
+     "w": 1200,
+     "h": 1401
+    },
+    {
+     "id": "flag-04",
+     "alt": "Criança corre com a bola em campo, com as tendas do evento ao fundo",
+     "w": 1200,
+     "h": 1401
+    },
+    {
+     "id": "flag-05",
+     "alt": "Três jogadores de uniforme verde lado a lado em campo",
+     "w": 1200,
+     "h": 1401
+    },
+    {
+     "id": "flag-06",
+     "alt": "Dois jogadores de uniforme verde posam juntos com os braços em arco",
+     "w": 1200,
+     "h": 1401
+    },
+    {
+     "id": "flag-football-02",
+     "alt": "Retrato de jogador de regata e óculos em campo de flag football",
+     "w": 1200,
+     "h": 1601
+    },
+    {
+     "id": "flag-football-03",
+     "alt": "Jogador de regata bege caminha com as bandeiras na cintura",
+     "w": 1200,
+     "h": 1601
+    },
+    {
+     "id": "flag-football-04",
+     "alt": "Jogadora de verde prepara o passe em campo",
+     "w": 1200,
+     "h": 1601
+    },
+    {
+     "id": "flag-football-05",
+     "alt": "Jogadora avança com a bola enquanto adversárias tentam tirar a bandeira",
+     "w": 1200,
+     "h": 1601
+    },
+    {
+     "id": "flag-football-06",
+     "alt": "Jogadora de verde se posiciona em campo",
+     "w": 1200,
+     "h": 1601
+    },
+    {
+     "id": "flag-football-07",
+     "alt": "Jogadoras disputam a jogada em campo de flag football",
+     "w": 1200,
+     "h": 1601
+    },
+    {
+     "id": "flag-football-08",
+     "alt": "Jogadora lança a bola em campo",
+     "w": 1200,
+     "h": 1601
+    },
+    {
+     "id": "flag-football-09",
+     "alt": "Jogadora se agacha para posicionar a bola",
+     "w": 1200,
+     "h": 1601
+    },
+    {
+     "id": "flag-football-10",
+     "alt": "Jogadora de uniforme preto e verde segura a bola",
+     "w": 1200,
+     "h": 1601
+    },
+    {
+     "id": "flag-football-11",
+     "alt": "Jogadora de uniforme preto e verde em campo",
+     "w": 1200,
+     "h": 1601
+    },
+    {
+     "id": "flag-football-12",
+     "alt": "Jogadora de uniforme preto e vermelho leva a mão à cabeça",
+     "w": 1200,
+     "h": 1601
+    },
+    {
+     "id": "flag-football-13",
+     "alt": "Jogador de óculos caminha em campo de flag football",
+     "w": 1200,
+     "h": 1601
+    }
+   ],
+   "rows": [
+    "p",
+    "pp",
+    "pppp",
+    "pp",
+    "ppp",
+    "pp",
+    "ppp",
+    "pp"
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "RETRATOS",
+   "centered": false,
+   "id": "retratos"
+  },
+  {
+   "type": "gallery",
+   "auto": false,
+   "photos": [
+    {
+     "id": "retratos-01",
+     "alt": "Jovem de óculos sentado em um banco, olhando para a câmera",
+     "w": 1088,
+     "h": 1440
+    },
+    {
+     "id": "retratos-02",
+     "alt": "Mulher de boné e camiseta preta olha para o lado em campo",
+     "w": 1200,
+     "h": 1502
+    },
+    {
+     "id": "retratos-03",
+     "alt": "Homem de camiseta preta com prancheta na pista",
+     "w": 1200,
+     "h": 1502
+    },
+    {
+     "id": "retratos-04",
+     "alt": "Casal se abraça em ensaio na praia",
+     "w": 1200,
+     "h": 1500
+    }
+   ],
+   "rows": [
+    "p",
+    "pp",
+    "p"
+   ]
+  },
+  {
+   "type": "button",
+   "label": "VER MAIS NO INSTAGRAM",
+   "href": "https://www.instagram.com/aquelafilmaker/",
+   "newTab": true
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "VAMOS GRAVAR O SEU PRÓXIMO JOGO ?",
+   "centered": true,
+   "id": "vamos-gravar",
+   "joinPrev": true
+  },
+  {
+   "type": "heading",
+   "level": 3,
+   "text": "Vídeos esportivos • Fotografia • Captação + edição rápida • Conteúdo pronto pro Instagram",
+   "centered": true
+  },
+  {
+   "type": "contact",
+   "id": "contato",
+   "sectionId": "contato-secao",
+   "title": "CONTATO",
+   "text": "Ficou interessado? Chama no direct — vamos trabalhar juntos !\n\nInstagram: @aquelafilmaker",
+   "button": {
+    "label": "CHAMAR NO DIRECT",
+    "href": "https://ig.me/m/aquelafilmaker",
+    "newTab": true
+   },
+   "image": {
+    "base": "contato",
+    "ws": [
+     700,
+     1400
+    ],
+    "w": 1400,
+    "h": 1634,
+    "ext": "webp"
+   }
+  }
+ ]
+}
