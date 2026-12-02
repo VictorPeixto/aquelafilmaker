@@ -2,7 +2,7 @@
 
 Página estática do portfólio de [@aquelafilmaker](https://www.instagram.com/aquelafilmaker/): vídeos esportivos, fotografia e conteúdo pronto para o Instagram. Atuação em SC e PR.
 
-Site: https://victorpeixto.github.io/aquelafilmaker/
+Site: https://aquelafilmaker.vercel.app/
 
 ## Estrutura
 
@@ -19,7 +19,7 @@ Site: https://victorpeixto.github.io/aquelafilmaker/
 
 ## Painel de edição
 
-Endereço: https://victorpeixto.github.io/aquelafilmaker/admin/ — entra com usuário e senha, edita fotos, vídeos, textos, ordem, data e cores, e clica em **Publicar alterações**. O site atualiza sozinho em cerca de 1 minuto.
+Endereço: https://aquelafilmaker.vercel.app/admin/ — entra com usuário e senha, edita fotos, vídeos, textos, ordem, data e cores, e clica em **Publicar alterações**. O site atualiza sozinho em cerca de 1 minuto.
 
 Configuração única (uma vez só): abrir `/admin/configurar.html`, escolher usuário e senha (mínimo 10 caracteres) e colar um token fine-grained do GitHub (https://github.com/settings/personal-access-tokens/new) restrito a este repositório, com permissão *Contents: Read and write*. O token fica criptografado em `admin/vault.json`; quando expirar, repita a configuração.
 
