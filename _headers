@@ -1,0 +1,9 @@
+# Cabeçalhos de cache (Netlify / Cloudflare Pages). Em outros hosts, aplicar o equivalente.
+/
+  Cache-Control: public, max-age=0, must-revalidate
+/index.html
+  Cache-Control: public, max-age=0, must-revalidate
+/assets/*
+  Cache-Control: public, max-age=31536000, immutable
+/js/*
+  Cache-Control: public, max-age=86400
