@@ -30,7 +30,9 @@
   "showHint": true,
   "hintTarget": "quem-e"
  },
- "theme": {},
+ "theme": {
+  "ink": "#f5ec00"
+ },
  "blocks": [
   {
    "type": "heading",
